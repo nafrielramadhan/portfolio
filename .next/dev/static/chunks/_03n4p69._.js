@@ -1,0 +1,2486 @@
+(globalThis["TURBOPACK"] || (globalThis["TURBOPACK"] = [])).push([typeof document === "object" ? document.currentScript : undefined,
+"[project]/components/sections/experience.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Experience",
+    ()=>Experience
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$down$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronDown$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/chevron-down.mjs [app-client] (ecmascript) <export default as ChevronDown>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+;
+function Experience() {
+    _s();
+    const [showAll, setShowAll] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const displayedExperiences = showAll ? __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["experiences"] : __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["experiences"].slice(0, 3);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+        id: "experiences",
+        className: "py-20",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mb-14 border-b border-hairline pb-4",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                    className: "font-mono text-sm font-bold uppercase tracking-widest text-ink",
+                    children: "EXPERIENCES"
+                }, void 0, false, {
+                    fileName: "[project]/components/sections/experience.tsx",
+                    lineNumber: 16,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/sections/experience.tsx",
+                lineNumber: 15,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "divide-y divide-hairline",
+                children: displayedExperiences.map((exp, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "grid grid-cols-1 gap-4 py-8 sm:grid-cols-12 sm:gap-8 first:pt-0",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "sm:col-span-4",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    className: "font-mono text-xs font-semibold uppercase tracking-wider text-ink-faint",
+                                    children: exp.period
+                                }, void 0, false, {
+                                    fileName: "[project]/components/sections/experience.tsx",
+                                    lineNumber: 30,
+                                    columnNumber: 15
+                                }, this)
+                            }, void 0, false, {
+                                fileName: "[project]/components/sections/experience.tsx",
+                                lineNumber: 29,
+                                columnNumber: 13
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "sm:col-span-8",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                        className: "font-display text-lg font-bold text-ink",
+                                        children: exp.role
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/sections/experience.tsx",
+                                        lineNumber: 37,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "font-mono text-xs font-medium text-signal",
+                                        children: exp.company
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/sections/experience.tsx",
+                                        lineNumber: 40,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+                                        className: "mt-3.5 space-y-2 text-[14px] leading-relaxed text-ink-muted",
+                                        children: exp.points.map((pt, pIdx)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                                className: "flex items-start gap-2.5",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        className: "mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-ink-faint/60"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/sections/experience.tsx",
+                                                        lineNumber: 48,
+                                                        columnNumber: 21
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        children: pt
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/sections/experience.tsx",
+                                                        lineNumber: 49,
+                                                        columnNumber: 21
+                                                    }, this)
+                                                ]
+                                            }, pIdx, true, {
+                                                fileName: "[project]/components/sections/experience.tsx",
+                                                lineNumber: 47,
+                                                columnNumber: 19
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/sections/experience.tsx",
+                                        lineNumber: 45,
+                                        columnNumber: 15
+                                    }, this),
+                                    exp.skills && exp.skills.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "mt-4 flex flex-wrap gap-1.5",
+                                        children: exp.skills.map((skill)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "rounded-lg border border-hairline bg-paper-raised/50 px-2.5 py-0.5 font-mono text-[11px] text-ink-muted",
+                                                children: skill
+                                            }, skill, false, {
+                                                fileName: "[project]/components/sections/experience.tsx",
+                                                lineNumber: 58,
+                                                columnNumber: 21
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/sections/experience.tsx",
+                                        lineNumber: 56,
+                                        columnNumber: 17
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/sections/experience.tsx",
+                                lineNumber: 36,
+                                columnNumber: 13
+                            }, this)
+                        ]
+                    }, exp.role + exp.company + index, true, {
+                        fileName: "[project]/components/sections/experience.tsx",
+                        lineNumber: 24,
+                        columnNumber: 11
+                    }, this))
+            }, void 0, false, {
+                fileName: "[project]/components/sections/experience.tsx",
+                lineNumber: 22,
+                columnNumber: 7
+            }, this),
+            __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["experiences"].length > 3 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mt-8 flex justify-center border-t border-hairline/60 pt-8",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                    onClick: ()=>setShowAll(!showAll),
+                    className: "group inline-flex items-center gap-2 rounded-full border border-hairline bg-paper px-6 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-ink shadow-sm transition hover:bg-paper-raised hover:border-signal hover:text-signal active:scale-95",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            children: showAll ? "Show less" : `Read more (${__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["experiences"].length - 3} more experiences)`
+                        }, void 0, false, {
+                            fileName: "[project]/components/sections/experience.tsx",
+                            lineNumber: 79,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$chevron$2d$down$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ChevronDown$3e$__["ChevronDown"], {
+                            className: `h-4 w-4 transition-transform duration-300 ${showAll ? "rotate-180 text-signal" : "group-hover:translate-y-0.5"}`
+                        }, void 0, false, {
+                            fileName: "[project]/components/sections/experience.tsx",
+                            lineNumber: 82,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/sections/experience.tsx",
+                    lineNumber: 75,
+                    columnNumber: 11
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/sections/experience.tsx",
+                lineNumber: 74,
+                columnNumber: 9
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mt-16 rounded-3xl border border-hairline bg-paper-raised/40 p-6 sm:p-8",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                        className: "font-mono text-xs font-bold uppercase tracking-widest text-ink-faint",
+                        children: "SKILLS & TECHNOLOGIES"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/experience.tsx",
+                        lineNumber: 93,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "mt-6 space-y-4",
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["stack"].map((group)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "grid grid-cols-1 items-baseline gap-2 sm:grid-cols-[180px_1fr] sm:gap-4",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "font-mono text-xs font-semibold uppercase tracking-wider text-ink-muted",
+                                        children: group.category
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/sections/experience.tsx",
+                                        lineNumber: 102,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "flex flex-wrap gap-1.5",
+                                        children: group.items.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                className: "rounded-lg border border-hairline bg-paper px-2.5 py-1 font-mono text-xs text-ink shadow-2xs transition hover:border-signal/40",
+                                                children: item
+                                            }, item, false, {
+                                                fileName: "[project]/components/sections/experience.tsx",
+                                                lineNumber: 107,
+                                                columnNumber: 19
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/sections/experience.tsx",
+                                        lineNumber: 105,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, group.category, true, {
+                                fileName: "[project]/components/sections/experience.tsx",
+                                lineNumber: 98,
+                                columnNumber: 13
+                            }, this))
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/experience.tsx",
+                        lineNumber: 96,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/sections/experience.tsx",
+                lineNumber: 92,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/sections/experience.tsx",
+        lineNumber: 13,
+        columnNumber: 5
+    }, this);
+}
+_s(Experience, "XC0nqMp5RnZIWkiCcJL//MdTvak=");
+_c = Experience;
+var _c;
+__turbopack_context__.k.register(_c, "Experience");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/sections/hero-canvas.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "HeroCanvas",
+    ()=>HeroCanvas
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/render/components/motion/proxy.mjs [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$intro$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/intro-widget.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$bio$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/bio-widget.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$photo$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/photo-widget.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$current$2d$work$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/current-work-widget.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$now$2d$playing$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/now-playing-widget.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$widgets$2f$flappy$2d$bird$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/widgets/flappy-bird-widget.tsx [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$widgets$2f$digital$2d$drawing$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/widgets/digital-drawing-widget.tsx [app-client] (ecmascript)");
+// Temporarily disabled widgets:
+// import { TodoWidget } from "@/components/ui/widgets/todo-widget";
+// import { WritingWidget } from "@/components/ui/widgets/writing-widget";
+// import { PetPhotoWidget } from "@/components/ui/widgets/pet-photo-widget";
+// import { ChangelogWidget } from "@/components/ui/widgets/changelog-widget";
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ui/draggable-sticker.tsx [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+function HeroCanvas() {
+    _s();
+    const containerRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const [isMouseDown, setIsMouseDown] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [startX, setStartX] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [scrollLeft, setScrollLeft] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    // Mouse Drag-to-Scroll support for canvas background
+    const handleMouseDown = (e)=>{
+        const target = e.target;
+        // Avoid dragging the canvas if user is interacting with stickers, buttons, inputs, links, or game
+        if (target.closest("button, input, a, pre, [role='img']")) return;
+        if (!containerRef.current) return;
+        setIsMouseDown(true);
+        setStartX(e.pageX - containerRef.current.offsetLeft);
+        setScrollLeft(containerRef.current.scrollLeft);
+    };
+    const handleMouseLeave = ()=>{
+        setIsMouseDown(false);
+    };
+    const handleMouseUp = ()=>{
+        setIsMouseDown(false);
+    };
+    const handleMouseMove = (e)=>{
+        if (!isMouseDown || !containerRef.current) return;
+        e.preventDefault();
+        const x = e.pageX - containerRef.current.offsetLeft;
+        const walk = (x - startX) * 1.5;
+        containerRef.current.scrollLeft = scrollLeft - walk;
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
+        className: "relative w-full overflow-hidden border-b border-hairline bg-[#F8F9FB] py-8 select-none",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "pointer-events-none absolute inset-0 opacity-70",
+                style: {
+                    backgroundImage: `
+            linear-gradient(to right, rgba(0, 0, 0, 0.065) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(0, 0, 0, 0.065) 1px, transparent 1px),
+            linear-gradient(to right, rgba(0, 0, 0, 0.025) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(0, 0, 0, 0.025) 1px, transparent 1px)
+          `,
+                    backgroundSize: "120px 120px, 120px 120px, 24px 24px, 24px 24px"
+                }
+            }, void 0, false, {
+                fileName: "[project]/components/sections/hero-canvas.tsx",
+                lineNumber: 56,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                ref: containerRef,
+                onMouseDown: handleMouseDown,
+                onMouseLeave: handleMouseLeave,
+                onMouseUp: handleMouseUp,
+                onMouseMove: handleMouseMove,
+                className: `flex w-full overflow-x-auto py-6 pb-12 transition-colors ${isMouseDown ? "cursor-grabbing" : "cursor-grab"} scrollbar-none [&::-webkit-scrollbar]:hidden`,
+                style: {
+                    scrollbarWidth: "none",
+                    msOverflowStyle: "none",
+                    paddingLeft: "max(1.5rem, calc((100vw - 72rem) / 2 + 1.5rem))",
+                    paddingRight: "max(1.5rem, calc((100vw - 72rem) / 2 + 1.5rem))"
+                },
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "flex shrink-0 items-stretch gap-7",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "flex flex-col justify-between gap-6",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+                                    whileHover: {
+                                        y: -4,
+                                        rotate: -0.5,
+                                        transition: {
+                                            duration: 0.2
+                                        }
+                                    },
+                                    className: "relative",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$intro$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["IntroWidget"], {}, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 92,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DraggableSticker"], {
+                                            src: "/stickers/obj_star_Nero_AI_Image_Upscaler_Anime.png",
+                                            alt: "Star sticker",
+                                            size: 58,
+                                            initialRotate: 14,
+                                            className: "-top-4 -left-4"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 94,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/sections/hero-canvas.tsx",
+                                    lineNumber: 88,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+                                    whileHover: {
+                                        y: -4,
+                                        rotate: 0.5,
+                                        transition: {
+                                            duration: 0.2
+                                        }
+                                    },
+                                    className: "relative",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$bio$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["BioWidget"], {}, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 107,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DraggableSticker"], {
+                                            src: "/stickers/karakter_nafriel.png",
+                                            alt: "Karakter Nafriel",
+                                            size: 115,
+                                            initialRotate: -6,
+                                            className: "-top-12 -right-6 z-40"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 109,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/sections/hero-canvas.tsx",
+                                    lineNumber: 103,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                            lineNumber: 87,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "flex flex-col justify-between gap-6",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+                                    whileHover: {
+                                        y: -4,
+                                        rotate: 0.5,
+                                        transition: {
+                                            duration: 0.2
+                                        }
+                                    },
+                                    className: "relative",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$photo$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PhotoWidget"], {}, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 125,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DraggableSticker"], {
+                                            src: "/stickers/obj_flower_Nero_AI_Image_Upscaler_Anime.png",
+                                            alt: "Flower sticker",
+                                            size: 66,
+                                            initialRotate: -12,
+                                            className: "-top-4 -left-4"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 127,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/sections/hero-canvas.tsx",
+                                    lineNumber: 121,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+                                    whileHover: {
+                                        y: -4,
+                                        rotate: -0.5,
+                                        transition: {
+                                            duration: 0.2
+                                        }
+                                    },
+                                    className: "relative",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$now$2d$playing$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["NowPlayingWidget"], {}, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 140,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DraggableSticker"], {
+                                            src: "/stickers/obj_strawberry_Nero_AI_Image_Upscaler_Anime.png",
+                                            alt: "Strawberry sticker",
+                                            size: 60,
+                                            initialRotate: 16,
+                                            className: "-bottom-3 -right-3"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 142,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/sections/hero-canvas.tsx",
+                                    lineNumber: 136,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                            lineNumber: 120,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "flex flex-col justify-between gap-6",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+                                    whileHover: {
+                                        y: -4,
+                                        rotate: -0.5,
+                                        transition: {
+                                            duration: 0.2
+                                        }
+                                    },
+                                    className: "relative",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$current$2d$work$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CurrentWorkWidget"], {}, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 158,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DraggableSticker"], {
+                                            src: "/stickers/paw_blackwhite.png",
+                                            alt: "Paw sticker",
+                                            size: 54,
+                                            initialRotate: 16,
+                                            className: "-top-4 -right-2"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 160,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/sections/hero-canvas.tsx",
+                                    lineNumber: 154,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+                                    whileHover: {
+                                        y: -4,
+                                        rotate: 0.5,
+                                        transition: {
+                                            duration: 0.2
+                                        }
+                                    },
+                                    className: "relative",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$widgets$2f$flappy$2d$bird$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FlappyBirdWidget"], {}, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 173,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DraggableSticker"], {
+                                            src: "/stickers/fish_winner.png",
+                                            alt: "Fish sticker",
+                                            size: 68,
+                                            initialRotate: 14,
+                                            className: "-top-8 -left-3"
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                                            lineNumber: 175,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/sections/hero-canvas.tsx",
+                                    lineNumber: 169,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                            lineNumber: 153,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "flex flex-col justify-start",
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+                                whileHover: {
+                                    y: -4,
+                                    rotate: 0.5,
+                                    transition: {
+                                        duration: 0.2
+                                    }
+                                },
+                                className: "relative",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$widgets$2f$digital$2d$drawing$2d$widget$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DigitalDrawingWidget"], {}, void 0, false, {
+                                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                                        lineNumber: 191,
+                                        columnNumber: 15
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ui$2f$draggable$2d$sticker$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DraggableSticker"], {
+                                        src: "/stickers/obj_basketball_Nero_AI_Image_Upscaler_Anime_Face.png",
+                                        alt: "Basketball anime sticker",
+                                        size: 70,
+                                        initialRotate: -14,
+                                        className: "-top-4 -right-3"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                                        lineNumber: 193,
+                                        columnNumber: 15
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/sections/hero-canvas.tsx",
+                                lineNumber: 187,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/components/sections/hero-canvas.tsx",
+                            lineNumber: 186,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/sections/hero-canvas.tsx",
+                    lineNumber: 85,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/sections/hero-canvas.tsx",
+                lineNumber: 70,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "pointer-events-none absolute inset-x-0 bottom-1.5 flex justify-between px-8 font-mono text-[9px] font-medium text-ink-faint/50 select-none",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 0"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 207,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 10"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 208,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 20"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 209,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 30"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 210,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 40"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 211,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 50"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 212,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 60"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 213,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 70"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 214,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 80"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 215,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 90"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 216,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        children: "| 100 (cm)"
+                    }, void 0, false, {
+                        fileName: "[project]/components/sections/hero-canvas.tsx",
+                        lineNumber: 217,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/sections/hero-canvas.tsx",
+                lineNumber: 206,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/sections/hero-canvas.tsx",
+        lineNumber: 54,
+        columnNumber: 5
+    }, this);
+}
+_s(HeroCanvas, "ktWpulaOAlUOiCqW6yvpOU6QiV0=");
+_c = HeroCanvas;
+var _c;
+__turbopack_context__.k.register(_c, "HeroCanvas");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/bio-widget.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "BioWidget",
+    ()=>BioWidget
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+;
+function BioWidget() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "flex h-full w-[380px] flex-col rounded-3xl border border-hairline bg-paper p-6 shadow-[0_1px_2px_rgba(21,23,27,0.04),0_12px_32px_-10px_rgba(21,23,27,0.1)]",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                className: "font-mono text-[11px] uppercase tracking-widest text-ink-faint",
+                children: "WHAT I'M INTO"
+            }, void 0, false, {
+                fileName: "[project]/components/ui/bio-widget.tsx",
+                lineNumber: 6,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mt-4 space-y-2.5 text-[14.5px] leading-relaxed text-ink",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].bio
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/bio-widget.tsx",
+                        lineNumber: 10,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: "text-ink-muted",
+                        children: "Always open to exploring new ideas, creative collaborations, and opportunities."
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/bio-widget.tsx",
+                        lineNumber: 11,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/bio-widget.tsx",
+                lineNumber: 9,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ui/bio-widget.tsx",
+        lineNumber: 5,
+        columnNumber: 5
+    }, this);
+}
+_c = BioWidget;
+var _c;
+__turbopack_context__.k.register(_c, "BioWidget");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/current-work-widget.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "CurrentWorkWidget",
+    ()=>CurrentWorkWidget
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+;
+function CurrentWorkWidget() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "flex h-full w-[380px] flex-col justify-between rounded-3xl border border-[#00694D]/15 bg-[#D6FFF4] p-6 shadow-[0_1px_2px_rgba(0,105,77,0.04),0_12px_32px_-10px_rgba(0,105,77,0.12)]",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "font-mono text-[11px] uppercase tracking-widest text-[#00694D]/75",
+                        children: "CURRENT WORK"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/current-work-widget.tsx",
+                        lineNumber: 7,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                        className: "mt-4 font-display text-[22px] font-bold leading-snug text-[#00694D]",
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].currentWork
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/current-work-widget.tsx",
+                        lineNumber: 10,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/current-work-widget.tsx",
+                lineNumber: 6,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                className: "mt-4 font-mono text-[11px] uppercase tracking-wider text-[#00694D]/60",
+                children: "Cohort 9 | 2026"
+            }, void 0, false, {
+                fileName: "[project]/components/ui/current-work-widget.tsx",
+                lineNumber: 14,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ui/current-work-widget.tsx",
+        lineNumber: 5,
+        columnNumber: 5
+    }, this);
+}
+_c = CurrentWorkWidget;
+var _c;
+__turbopack_context__.k.register(_c, "CurrentWorkWidget");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/draggable-sticker.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "DraggableSticker",
+    ()=>DraggableSticker
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/framer-motion/dist/es/render/components/motion/proxy.mjs [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-client] (ecmascript)");
+"use client";
+;
+;
+;
+function DraggableSticker({ src, alt, className = "", size = 76, initialRotate = 0, zIndex = 30 }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
+        drag: true,
+        dragMomentum: false,
+        dragElastic: 0.15,
+        onPointerDown: (e)=>e.stopPropagation(),
+        initial: {
+            rotate: initialRotate,
+            scale: 1
+        },
+        whileHover: {
+            scale: 1.12,
+            rotate: initialRotate + (initialRotate >= 0 ? 6 : -6),
+            cursor: "grab",
+            transition: {
+                type: "spring",
+                stiffness: 400,
+                damping: 15
+            }
+        },
+        whileDrag: {
+            scale: 1.22,
+            rotate: initialRotate - 8,
+            cursor: "grabbing",
+            zIndex: 50
+        },
+        className: `absolute select-none touch-none filter drop-shadow-[0_4px_12px_rgba(0,0,0,0.15)] ${className}`,
+        style: {
+            zIndex
+        },
+        role: "img",
+        "aria-label": `${alt} sticker (draggable)`,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "relative pointer-events-none",
+            style: {
+                width: size,
+                height: size
+            },
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                src: src,
+                alt: alt,
+                fill: true,
+                sizes: `${size * 2}px`,
+                className: "object-contain",
+                draggable: false,
+                priority: true
+            }, void 0, false, {
+                fileName: "[project]/components/ui/draggable-sticker.tsx",
+                lineNumber: 48,
+                columnNumber: 9
+            }, this)
+        }, void 0, false, {
+            fileName: "[project]/components/ui/draggable-sticker.tsx",
+            lineNumber: 47,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/ui/draggable-sticker.tsx",
+        lineNumber: 24,
+        columnNumber: 5
+    }, this);
+}
+_c = DraggableSticker;
+var _c;
+__turbopack_context__.k.register(_c, "DraggableSticker");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/intro-widget.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "IntroWidget",
+    ()=>IntroWidget
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+;
+function IntroWidget() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "flex h-full w-[380px] flex-col justify-between rounded-3xl border border-hairline bg-paper p-6 shadow-[0_1px_2px_rgba(21,23,27,0.04),0_12px_32px_-10px_rgba(21,23,27,0.1)]",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                    className: "font-mono text-[11px] uppercase tracking-widest text-ink-faint",
+                    children: "ABOUT"
+                }, void 0, false, {
+                    fileName: "[project]/components/ui/intro-widget.tsx",
+                    lineNumber: 7,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
+                    className: "mt-4 font-display text-[26px] font-bold leading-tight tracking-tight text-ink sm:text-[28px]",
+                    children: [
+                        __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].name,
+                        " is a",
+                        " ",
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                            className: "text-signal",
+                            children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].role.replace(/\?+/g, "")
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/intro-widget.tsx",
+                            lineNumber: 12,
+                            columnNumber: 11
+                        }, this),
+                        " ",
+                        __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].headline
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/ui/intro-widget.tsx",
+                    lineNumber: 10,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/ui/intro-widget.tsx",
+            lineNumber: 6,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/ui/intro-widget.tsx",
+        lineNumber: 5,
+        columnNumber: 5
+    }, this);
+}
+_c = IntroWidget;
+var _c;
+__turbopack_context__.k.register(_c, "IntroWidget");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/nav.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "Nav",
+    ()=>Nav
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+const links = [
+    {
+        label: "HOME",
+        href: "#"
+    },
+    {
+        label: "WORK",
+        href: "#projects"
+    },
+    {
+        label: "EXPERIENCES",
+        href: "#experience"
+    },
+    {
+        label: "CONTACT",
+        href: "#contact"
+    }
+];
+function Nav() {
+    _s();
+    const [timeStr, setTimeStr] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "Nav.useEffect": ()=>{
+            const updateTime = {
+                "Nav.useEffect.updateTime": ()=>{
+                    const formatted = new Intl.DateTimeFormat("en-US", {
+                        hour: "2-digit",
+                        minute: "2-digit",
+                        hour12: true,
+                        timeZone: "Asia/Jakarta"
+                    }).format(new Date());
+                    setTimeStr(`ID ${formatted}`);
+                }
+            }["Nav.useEffect.updateTime"];
+            updateTime();
+            const interval = setInterval(updateTime, 30_000);
+            return ({
+                "Nav.useEffect": ()=>clearInterval(interval)
+            })["Nav.useEffect"];
+        }
+    }["Nav.useEffect"], []);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("header", {
+        className: "sticky top-0 z-50 border-b border-hairline bg-paper/85 backdrop-blur-md",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
+            className: "mx-auto flex max-w-6xl items-center justify-between px-6 py-4",
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                    href: "#",
+                    className: "font-mono text-xs font-bold uppercase tracking-wider text-ink transition hover:text-signal",
+                    children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].name
+                }, void 0, false, {
+                    fileName: "[project]/components/ui/nav.tsx",
+                    lineNumber: 37,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+                    className: "hidden sm:flex items-center gap-6 font-mono text-xs font-medium uppercase tracking-wider text-ink-muted",
+                    children: links.map((l)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                href: l.href,
+                                className: "transition-colors hover:text-ink",
+                                children: l.label
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/nav.tsx",
+                                lineNumber: 48,
+                                columnNumber: 15
+                            }, this)
+                        }, l.label, false, {
+                            fileName: "[project]/components/ui/nav.tsx",
+                            lineNumber: 47,
+                            columnNumber: 13
+                        }, this))
+                }, void 0, false, {
+                    fileName: "[project]/components/ui/nav.tsx",
+                    lineNumber: 45,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "flex items-center gap-4",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "font-mono text-xs text-ink-muted",
+                        children: timeStr || "ID 09:00 AM"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/nav.tsx",
+                        lineNumber: 57,
+                        columnNumber: 11
+                    }, this)
+                }, void 0, false, {
+                    fileName: "[project]/components/ui/nav.tsx",
+                    lineNumber: 56,
+                    columnNumber: 9
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/ui/nav.tsx",
+            lineNumber: 35,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/ui/nav.tsx",
+        lineNumber: 34,
+        columnNumber: 5
+    }, this);
+}
+_s(Nav, "slqSCg1Wu62+5NmwiG7e8MNLOO4=");
+_c = Nav;
+var _c;
+__turbopack_context__.k.register(_c, "Nav");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/now-playing-widget.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "NowPlayingWidget",
+    ()=>NowPlayingWidget
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/play.mjs [app-client] (ecmascript) <export default as Play>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/pause.mjs [app-client] (ecmascript) <export default as Pause>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$skip$2d$back$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__SkipBack$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/skip-back.mjs [app-client] (ecmascript) <export default as SkipBack>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$skip$2d$forward$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__SkipForward$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/skip-forward.mjs [app-client] (ecmascript) <export default as SkipForward>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/arrow-up-right.mjs [app-client] (ecmascript) <export default as ArrowUpRight>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+;
+;
+// Custom Spotify Icon SVG component
+function SpotifyIcon({ className = "h-4 w-4" }) {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
+        className: className,
+        viewBox: "0 0 24 24",
+        fill: "currentColor",
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("path", {
+            d: "M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.485 17.306c-.215.353-.674.464-1.026.25-2.812-1.718-6.352-2.107-10.52-1.155-.403.092-.806-.16-.898-.563-.092-.403.16-.806.563-.898 4.567-1.042 8.473-.598 11.63 1.339.353.216.464.675.251 1.027zm1.464-3.255c-.27.44-.848.577-1.288.307-3.22-1.978-8.128-2.55-11.936-1.393-.497.151-1.026-.135-1.177-.632-.151-.497.135-1.026.632-1.177 4.354-1.32 9.772-.682 13.462 1.587.44.27.577.848.307 1.308zm.126-3.39c-3.86-2.292-10.228-2.504-13.9-1.39-.592.18-1.222-.154-1.402-.746-.18-.592.154-1.222.746-1.402 4.225-1.283 11.258-1.036 15.703 1.602.533.316.708 1.008.392 1.541-.316.533-1.008.708-1.539.395z"
+        }, void 0, false, {
+            fileName: "[project]/components/ui/now-playing-widget.tsx",
+            lineNumber: 12,
+            columnNumber: 7
+        }, this)
+    }, void 0, false, {
+        fileName: "[project]/components/ui/now-playing-widget.tsx",
+        lineNumber: 11,
+        columnNumber: 5
+    }, this);
+}
+_c = SpotifyIcon;
+function NowPlayingWidget() {
+    _s();
+    const [currentIdx, setCurrentIdx] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [isPlaying, setIsPlaying] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [currentTime, setCurrentTime] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [duration, setDuration] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["spotifyPlaylist"][0]?.duration || 279);
+    const audioRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const synthIntervalRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(null);
+    const isPlayingRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(isPlaying);
+    isPlayingRef.current = isPlaying;
+    const track = __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["spotifyPlaylist"][currentIdx] || __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["spotifyPlaylist"][0];
+    const handleNext = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
+        "NowPlayingWidget.useCallback[handleNext]": ()=>{
+            setCurrentTime(0);
+            setCurrentIdx({
+                "NowPlayingWidget.useCallback[handleNext]": (prev)=>(prev + 1) % __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["spotifyPlaylist"].length
+            }["NowPlayingWidget.useCallback[handleNext]"]);
+        }
+    }["NowPlayingWidget.useCallback[handleNext]"], []);
+    const handlePrev = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
+        "NowPlayingWidget.useCallback[handlePrev]": ()=>{
+            setCurrentTime(0);
+            setCurrentIdx({
+                "NowPlayingWidget.useCallback[handlePrev]": (prev)=>(prev - 1 + __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["spotifyPlaylist"].length) % __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["spotifyPlaylist"].length
+            }["NowPlayingWidget.useCallback[handlePrev]"]);
+        }
+    }["NowPlayingWidget.useCallback[handlePrev]"], []);
+    // Initialize and handle Audio Element
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "NowPlayingWidget.useEffect": ()=>{
+            const audio = new Audio();
+            audio.src = track.audioUrl;
+            audio.crossOrigin = "anonymous";
+            audioRef.current = audio;
+            // Set initial duration from track config
+            setDuration(track.duration || 279);
+            const handleLoadedMetadata = {
+                "NowPlayingWidget.useEffect.handleLoadedMetadata": ()=>{
+                    if (audio.duration && !isNaN(audio.duration) && isFinite(audio.duration)) {
+                        setDuration(Math.round(audio.duration));
+                    }
+                }
+            }["NowPlayingWidget.useEffect.handleLoadedMetadata"];
+            const handleTimeUpdate = {
+                "NowPlayingWidget.useEffect.handleTimeUpdate": ()=>{
+                    if (audio.currentTime !== undefined) {
+                        setCurrentTime(audio.currentTime);
+                    }
+                }
+            }["NowPlayingWidget.useEffect.handleTimeUpdate"];
+            const handleEnded = {
+                "NowPlayingWidget.useEffect.handleEnded": ()=>{
+                    handleNext();
+                }
+            }["NowPlayingWidget.useEffect.handleEnded"];
+            audio.addEventListener("loadedmetadata", handleLoadedMetadata);
+            audio.addEventListener("timeupdate", handleTimeUpdate);
+            audio.addEventListener("ended", handleEnded);
+            // If already playing, automatically play next track
+            if (isPlayingRef.current) {
+                audio.play().then({
+                    "NowPlayingWidget.useEffect": ()=>setIsPlaying(true)
+                }["NowPlayingWidget.useEffect"]).catch({
+                    "NowPlayingWidget.useEffect": ()=>setIsPlaying(true)
+                }["NowPlayingWidget.useEffect"]);
+            }
+            return ({
+                "NowPlayingWidget.useEffect": ()=>{
+                    audio.pause();
+                    audio.removeEventListener("loadedmetadata", handleLoadedMetadata);
+                    audio.removeEventListener("timeupdate", handleTimeUpdate);
+                    audio.removeEventListener("ended", handleEnded);
+                    if (synthIntervalRef.current) clearInterval(synthIntervalRef.current);
+                }
+            })["NowPlayingWidget.useEffect"];
+        }
+    }["NowPlayingWidget.useEffect"], [
+        currentIdx,
+        track,
+        handleNext
+    ]);
+    // Handle Play / Pause
+    const togglePlay = ()=>{
+        if (!audioRef.current) return;
+        if (isPlaying) {
+            audioRef.current.pause();
+            setIsPlaying(false);
+            if (synthIntervalRef.current) clearInterval(synthIntervalRef.current);
+        } else {
+            audioRef.current.play().then(()=>{
+                setIsPlaying(true);
+            }).catch(()=>{
+                // Fallback timer if browser blocks audio autoplay/CORS
+                setIsPlaying(true);
+                if (synthIntervalRef.current) clearInterval(synthIntervalRef.current);
+                synthIntervalRef.current = setInterval(()=>{
+                    setCurrentTime((t)=>{
+                        const next = t + 1;
+                        if (next >= duration) {
+                            handleNext();
+                            return 0;
+                        }
+                        return next;
+                    });
+                }, 1000);
+            });
+        }
+    };
+    // Scrub / Seek Progress Bar handler
+    const handleSeek = (e)=>{
+        const rect = e.currentTarget.getBoundingClientRect();
+        const clickRatio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+        const newTime = clickRatio * duration;
+        setCurrentTime(newTime);
+        if (audioRef.current) {
+            try {
+                audioRef.current.currentTime = newTime;
+            } catch  {
+            // ignore seek error if audio hasn't buffered yet
+            }
+        }
+    };
+    // Format seconds to mm:ss (e.g. 279 -> 4:39)
+    const formatTime = (secs)=>{
+        const safeSecs = Math.max(0, Math.floor(secs));
+        const m = Math.floor(safeSecs / 60);
+        const s = Math.floor(safeSecs % 60);
+        return `${m}:${s < 10 ? "0" : ""}${s}`;
+    };
+    const progressPercent = Math.min(100, Math.max(0, currentTime / (duration || 1) * 100));
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "relative flex w-[350px] flex-col rounded-3xl border border-hairline bg-paper p-5 shadow-[0_1px_2px_rgba(21,23,27,0.04),0_12px_32px_-10px_rgba(21,23,27,0.1)]",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "flex items-center justify-between",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                        href: track.spotifyUrl,
+                        target: "_blank",
+                        rel: "noreferrer",
+                        className: "group flex items-center gap-2 text-[#1DB954] transition hover:opacity-80",
+                        title: "Open in Spotify",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SpotifyIcon, {
+                                className: "h-4 w-4"
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 156,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "font-mono text-[10px] font-bold uppercase tracking-widest text-ink",
+                                children: "Spotify"
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 157,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: "flex h-1.5 w-1.5 rounded-full bg-[#1DB954] animate-pulse"
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 160,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 149,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "flex h-4 items-end gap-0.5",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: `w-0.5 rounded-full bg-[#1DB954] transition-all duration-300 ${isPlaying ? "h-4 animate-[bounce_0.8s_ease-in-out_infinite]" : "h-1.5"}`
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 165,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: `w-0.5 rounded-full bg-[#1DB954] transition-all duration-300 ${isPlaying ? "h-3 animate-[bounce_1.1s_ease-in-out_infinite]" : "h-2"}`
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 170,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: `w-0.5 rounded-full bg-[#1DB954] transition-all duration-300 ${isPlaying ? "h-4.5 animate-[bounce_0.9s_ease-in-out_infinite]" : "h-1"}`
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 175,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                className: `w-0.5 rounded-full bg-[#1DB954] transition-all duration-300 ${isPlaying ? "h-2.5 animate-[bounce_1.2s_ease-in-out_infinite]" : "h-1.5"}`
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 180,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 164,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                lineNumber: 148,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mt-4 flex items-center gap-3.5",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: `relative flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl bg-gradient-to-br ${track.gradient} shadow-md`,
+                        children: track.coverImage ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                            src: track.coverImage,
+                            alt: track.title,
+                            fill: true,
+                            sizes: "56px",
+                            className: "object-cover",
+                            unoptimized: true
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/now-playing-widget.tsx",
+                            lineNumber: 195,
+                            columnNumber: 13
+                        }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(SpotifyIcon, {
+                            className: "h-7 w-7 text-white/80"
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/now-playing-widget.tsx",
+                            lineNumber: 204,
+                            columnNumber: 13
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 191,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "min-w-0 flex-1",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                href: track.spotifyUrl,
+                                target: "_blank",
+                                rel: "noreferrer",
+                                className: "group flex items-center gap-1 font-display text-[15px] font-bold text-ink hover:text-[#1DB954] transition truncate",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                        className: "truncate",
+                                        children: track.title
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                        lineNumber: 216,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {
+                                        className: "h-3 w-3 shrink-0 opacity-0 transition group-hover:opacity-100"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                        lineNumber: 217,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 210,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "truncate font-mono text-[11px] text-ink-muted",
+                                children: track.artist
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 219,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                className: "truncate font-mono text-[10px] text-ink-faint",
+                                children: track.album
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 222,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 209,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                lineNumber: 189,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mt-4",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        onClick: handleSeek,
+                        className: "group relative cursor-pointer py-1.5",
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "relative h-1.5 w-full overflow-hidden rounded-full bg-paper-raised transition group-hover:h-2",
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "h-full rounded-full bg-[#1DB954] transition-all duration-100 ease-linear",
+                                style: {
+                                    width: `${progressPercent}%`
+                                }
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 236,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/now-playing-widget.tsx",
+                            lineNumber: 235,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 231,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                        className: "flex items-center justify-between font-mono text-[9.5px] text-ink-faint",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                children: formatTime(currentTime)
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 244,
+                                columnNumber: 11
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                children: formatTime(duration)
+                            }, void 0, false, {
+                                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                                lineNumber: 245,
+                                columnNumber: 11
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 243,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                lineNumber: 229,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mt-2 flex items-center justify-center gap-4",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        onClick: handlePrev,
+                        "aria-label": "Previous track",
+                        className: "flex h-8 w-8 items-center justify-center rounded-full text-ink-muted transition hover:text-ink active:scale-90",
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$skip$2d$back$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__SkipBack$3e$__["SkipBack"], {
+                            className: "h-4 w-4"
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/now-playing-widget.tsx",
+                            lineNumber: 256,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 251,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        onClick: togglePlay,
+                        "aria-label": isPlaying ? "Pause" : "Play",
+                        className: "flex h-10 w-10 items-center justify-center rounded-full bg-[#1DB954] text-white shadow-md transition hover:scale-105 active:scale-95",
+                        children: isPlaying ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {
+                            className: "h-4 w-4 fill-white"
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/now-playing-widget.tsx",
+                            lineNumber: 265,
+                            columnNumber: 13
+                        }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
+                            className: "h-4 w-4 fill-white translate-x-0.5"
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/now-playing-widget.tsx",
+                            lineNumber: 267,
+                            columnNumber: 13
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 259,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        onClick: handleNext,
+                        "aria-label": "Next track",
+                        className: "flex h-8 w-8 items-center justify-center rounded-full text-ink-muted transition hover:text-ink active:scale-90",
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$skip$2d$forward$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__SkipForward$3e$__["SkipForward"], {
+                            className: "h-4 w-4"
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/now-playing-widget.tsx",
+                            lineNumber: 276,
+                            columnNumber: 11
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/now-playing-widget.tsx",
+                        lineNumber: 271,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/now-playing-widget.tsx",
+                lineNumber: 250,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ui/now-playing-widget.tsx",
+        lineNumber: 146,
+        columnNumber: 5
+    }, this);
+}
+_s(NowPlayingWidget, "0k5LKyN0eYMIaM0dwh8KHFAW6m0=");
+_c1 = NowPlayingWidget;
+var _c, _c1;
+__turbopack_context__.k.register(_c, "SpotifyIcon");
+__turbopack_context__.k.register(_c1, "NowPlayingWidget");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/photo-widget.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "PhotoWidget",
+    ()=>PhotoWidget
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/image.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+;
+;
+function PhotoWidget() {
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        className: "relative aspect-[4/5] w-[270px] overflow-hidden rounded-3xl border border-hairline bg-paper-raised shadow-[0_1px_2px_rgba(21,23,27,0.04),0_12px_32px_-10px_rgba(21,23,27,0.14)]",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                src: "/photos/headShot.JPG",
+                alt: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].name,
+                fill: true,
+                sizes: "270px",
+                className: "object-cover transition-transform duration-500 hover:scale-105",
+                priority: true
+            }, void 0, false, {
+                fileName: "[project]/components/ui/photo-widget.tsx",
+                lineNumber: 9,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/40 to-transparent"
+            }, void 0, false, {
+                fileName: "[project]/components/ui/photo-widget.tsx",
+                lineNumber: 19,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "absolute bottom-4 left-4 flex items-center gap-1.5 rounded-xl border border-white/30 bg-paper/90 px-2.5 py-1 shadow-sm backdrop-blur-xs",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "h-2 w-2 rounded-full bg-live"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/photo-widget.tsx",
+                        lineNumber: 23,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "font-mono text-[10px] font-bold text-ink",
+                        children: __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["profile"].location
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/photo-widget.tsx",
+                        lineNumber: 24,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/photo-widget.tsx",
+                lineNumber: 22,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ui/photo-widget.tsx",
+        lineNumber: 7,
+        columnNumber: 5
+    }, this);
+}
+_c = PhotoWidget;
+var _c;
+__turbopack_context__.k.register(_c, "PhotoWidget");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/widgets/digital-drawing-widget.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "DigitalDrawingWidget",
+    ()=>DigitalDrawingWidget
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/lib/data.ts [app-client] (ecmascript)");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+function DigitalDrawingWidget() {
+    _s();
+    const [currentIdx, setCurrentIdx] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const current = __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["drawingsList"][currentIdx] || __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["drawingsList"][0];
+    const handleNext = ()=>{
+        setCurrentIdx((prev)=>(prev + 1) % __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["drawingsList"].length);
+    };
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        onClick: handleNext,
+        className: "relative flex w-fit cursor-pointer flex-col rounded-3xl border border-hairline bg-paper p-4 shadow-[0_1px_2px_rgba(21,23,27,0.04),0_12px_32px_-10px_rgba(21,23,27,0.1)] select-none transition-all duration-300 hover:shadow-md",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "flex items-center justify-between gap-4 px-1 pb-2.5",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "font-mono text-[10px] font-bold uppercase tracking-widest text-ink-faint",
+                        children: "MY DRAWINGS"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/widgets/digital-drawing-widget.tsx",
+                        lineNumber: 22,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "font-mono text-[10px] text-ink-faint",
+                        children: [
+                            currentIdx + 1,
+                            "/",
+                            __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["drawingsList"].length
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ui/widgets/digital-drawing-widget.tsx",
+                        lineNumber: 25,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/widgets/digital-drawing-widget.tsx",
+                lineNumber: 21,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "relative overflow-hidden rounded-2xl flex items-center justify-center",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
+                    src: current.src,
+                    alt: current.title || "Digital Drawing",
+                    className: "block max-h-[340px] max-w-[340px] min-h-[180px] w-auto h-auto object-contain rounded-2xl transition-transform duration-300 hover:scale-[1.02]",
+                    loading: "eager"
+                }, void 0, false, {
+                    fileName: "[project]/components/ui/widgets/digital-drawing-widget.tsx",
+                    lineNumber: 33,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/ui/widgets/digital-drawing-widget.tsx",
+                lineNumber: 31,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ui/widgets/digital-drawing-widget.tsx",
+        lineNumber: 16,
+        columnNumber: 5
+    }, this);
+}
+_s(DigitalDrawingWidget, "7MrVgxdlSQDEJTuv7wkb2tUtvUE=");
+_c = DigitalDrawingWidget;
+var _c;
+__turbopack_context__.k.register(_c, "DigitalDrawingWidget");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/components/ui/widgets/flappy-bird-widget.tsx [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "FlappyBirdWidget",
+    ()=>FlappyBirdWidget
+]);
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/play.mjs [app-client] (ecmascript) <export default as Play>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$rotate$2d$ccw$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__RotateCcw$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/rotate-ccw.mjs [app-client] (ecmascript) <export default as RotateCcw>");
+;
+var _s = __turbopack_context__.k.signature();
+"use client";
+;
+;
+const BOARD_WIDTH = 26;
+const BOARD_HEIGHT = 14;
+const GRAVITY = 0.35;
+const JUMP_FORCE = -1.4;
+const PIPE_WIDTH = 3;
+const PIPE_GAP = 5;
+function FlappyBirdWidget() {
+    _s();
+    const [birdY, setBirdY] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(6);
+    const [velocity, setVelocity] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [pipes, setPipes] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])([
+        {
+            x: 21,
+            gapTop: 4,
+            passed: false
+        },
+        {
+            x: 35,
+            gapTop: 7,
+            passed: false
+        }
+    ]);
+    const [score, setScore] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    const [isPlaying, setIsPlaying] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const [gameOver, setGameOver] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
+    const birdYRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(birdY);
+    birdYRef.current = birdY;
+    const velRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(velocity);
+    velRef.current = velocity;
+    const pipesRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(pipes);
+    pipesRef.current = pipes;
+    const isPlayingRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(isPlaying);
+    isPlayingRef.current = isPlaying;
+    const gameOverRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useRef"])(gameOver);
+    gameOverRef.current = gameOver;
+    // Jump / Flap action
+    const jump = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
+        "FlappyBirdWidget.useCallback[jump]": ()=>{
+            if (gameOverRef.current) {
+                resetGame();
+                return;
+            }
+            if (!isPlayingRef.current) {
+                setIsPlaying(true);
+            }
+            setVelocity(JUMP_FORCE);
+            velRef.current = JUMP_FORCE;
+        }
+    }["FlappyBirdWidget.useCallback[jump]"], []);
+    const resetGame = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useCallback"])({
+        "FlappyBirdWidget.useCallback[resetGame]": ()=>{
+            setBirdY(6);
+            setVelocity(0);
+            setPipes([
+                {
+                    x: 21,
+                    gapTop: 4,
+                    passed: false
+                },
+                {
+                    x: 35,
+                    gapTop: 7,
+                    passed: false
+                }
+            ]);
+            setScore(0);
+            setGameOver(false);
+            setIsPlaying(true);
+        }
+    }["FlappyBirdWidget.useCallback[resetGame]"], []);
+    // Keyboard navigation (Space, ArrowUp, KeyW)
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "FlappyBirdWidget.useEffect": ()=>{
+            const handleKeyDown = {
+                "FlappyBirdWidget.useEffect.handleKeyDown": (e)=>{
+                    if ([
+                        "Space",
+                        "ArrowUp",
+                        "KeyW"
+                    ].includes(e.code)) {
+                        e.preventDefault();
+                        jump();
+                    }
+                }
+            }["FlappyBirdWidget.useEffect.handleKeyDown"];
+            window.addEventListener("keydown", handleKeyDown);
+            return ({
+                "FlappyBirdWidget.useEffect": ()=>window.removeEventListener("keydown", handleKeyDown)
+            })["FlappyBirdWidget.useEffect"];
+        }
+    }["FlappyBirdWidget.useEffect"], [
+        jump
+    ]);
+    // Game Loop
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "FlappyBirdWidget.useEffect": ()=>{
+            if (!isPlaying || gameOver) return;
+            const gameInterval = setInterval({
+                "FlappyBirdWidget.useEffect.gameInterval": ()=>{
+                    // 1. Update Bird physics
+                    const newVel = velRef.current + GRAVITY;
+                    const newY = birdYRef.current + newVel;
+                    setVelocity(newVel);
+                    setBirdY(newY);
+                    // Check boundary collision
+                    if (newY < 0 || newY >= BOARD_HEIGHT) {
+                        setGameOver(true);
+                        setIsPlaying(false);
+                        return;
+                    }
+                    // 2. Update Pipes
+                    const birdIntY = Math.round(newY);
+                    const birdX = 7; // Fixed bird horizontal column
+                    setPipes({
+                        "FlappyBirdWidget.useEffect.gameInterval": (prevPipes)=>{
+                            let newScore = score;
+                            const updated = prevPipes.map({
+                                "FlappyBirdWidget.useEffect.gameInterval.updated": (pipe)=>{
+                                    const nextX = pipe.x - 1;
+                                    // Score increment when passing pipe
+                                    if (!pipe.passed && nextX + PIPE_WIDTH < birdX) {
+                                        newScore += 1;
+                                        setScore(newScore);
+                                        return {
+                                            ...pipe,
+                                            x: nextX,
+                                            passed: true
+                                        };
+                                    }
+                                    return {
+                                        ...pipe,
+                                        x: nextX
+                                    };
+                                }
+                            }["FlappyBirdWidget.useEffect.gameInterval.updated"]).filter({
+                                "FlappyBirdWidget.useEffect.gameInterval.updated": (pipe)=>pipe.x + PIPE_WIDTH >= 0
+                            }["FlappyBirdWidget.useEffect.gameInterval.updated"]);
+                            // Spawn new pipe if needed
+                            const lastPipe = updated[updated.length - 1];
+                            if (!lastPipe || lastPipe.x <= BOARD_WIDTH - 12) {
+                                const randomGap = Math.floor(Math.random() * (BOARD_HEIGHT - PIPE_GAP - 2)) + 1;
+                                updated.push({
+                                    x: BOARD_WIDTH,
+                                    gapTop: randomGap,
+                                    passed: false
+                                });
+                            }
+                            // Check collision with pipes
+                            for (const pipe of updated){
+                                if (birdX >= pipe.x && birdX < pipe.x + PIPE_WIDTH) {
+                                    if (birdIntY < pipe.gapTop || birdIntY >= pipe.gapTop + PIPE_GAP) {
+                                        setGameOver(true);
+                                        setIsPlaying(false);
+                                        break;
+                                    }
+                                }
+                            }
+                            return updated;
+                        }
+                    }["FlappyBirdWidget.useEffect.gameInterval"]);
+                }
+            }["FlappyBirdWidget.useEffect.gameInterval"], 110);
+            return ({
+                "FlappyBirdWidget.useEffect": ()=>clearInterval(gameInterval)
+            })["FlappyBirdWidget.useEffect"];
+        }
+    }["FlappyBirdWidget.useEffect"], [
+        isPlaying,
+        gameOver,
+        score
+    ]);
+    // Render ASCII Frame
+    const renderAsciiRows = ()=>{
+        const grid = Array.from({
+            length: BOARD_HEIGHT
+        }, ()=>Array.from({
+                length: BOARD_WIDTH
+            }, ()=>" "));
+        // Draw Pipes
+        pipes.forEach((pipe)=>{
+            for(let y = 0; y < BOARD_HEIGHT; y++){
+                if (y < pipe.gapTop || y >= pipe.gapTop + PIPE_GAP) {
+                    for(let px = 0; px < PIPE_WIDTH; px++){
+                        const gridX = pipe.x + px;
+                        if (gridX >= 0 && gridX < BOARD_WIDTH) {
+                            grid[y][gridX] = "█";
+                        }
+                    }
+                }
+            }
+        });
+        // Draw Bird
+        const birdIntY = Math.min(BOARD_HEIGHT - 1, Math.max(0, Math.round(birdY)));
+        const birdX = 7;
+        if (grid[birdIntY] && birdX < BOARD_WIDTH) {
+            grid[birdIntY][birdX] = velocity < 0 ? "^" : ">";
+        }
+        return grid.map((row)=>`| ${row.join("")} |`).join("\n");
+    };
+    const border = `+${"-".repeat(BOARD_WIDTH + 2)}+`;
+    // Perfectly calculate inner score row to ensure right pipe always aligns
+    const leftInfo = `SCORE: ${score}`;
+    const rightInfo = gameOver ? "GAME OVER!" : isPlaying ? "FLAP!" : "USE SPACE";
+    const spaceCount = Math.max(1, BOARD_WIDTH - leftInfo.length - rightInfo.length);
+    const scoreRow = `| ${leftInfo}${" ".repeat(spaceCount)}${rightInfo} |`;
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+        onClick: jump,
+        className: "relative flex w-fit cursor-pointer flex-col rounded-3xl border border-hairline bg-paper p-4 shadow-[0_1px_2px_rgba(21,23,27,0.04),0_12px_32px_-10px_rgba(21,23,27,0.1)] select-none",
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "flex items-center justify-between px-1",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                        className: "font-mono text-[10px] font-bold uppercase tracking-widest text-ink-faint",
+                        children: "PLAY FLAPPY BIRD"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+                        lineNumber: 192,
+                        columnNumber: 9
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                        onClick: (e)=>{
+                            e.stopPropagation();
+                            gameOver ? resetGame() : setIsPlaying(!isPlaying);
+                        },
+                        className: "flex h-5 w-5 items-center justify-center rounded-md text-ink-muted transition hover:text-ink hover:bg-paper-raised",
+                        title: isPlaying ? "Pause" : "Play / Restart",
+                        children: gameOver ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$rotate$2d$ccw$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__RotateCcw$3e$__["RotateCcw"], {
+                            className: "h-3 w-3"
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+                            lineNumber: 204,
+                            columnNumber: 13
+                        }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
+                            className: `h-3 w-3 ${isPlaying ? "fill-signal text-signal" : ""}`
+                        }, void 0, false, {
+                            fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+                            lineNumber: 206,
+                            columnNumber: 13
+                        }, this)
+                    }, void 0, false, {
+                        fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+                        lineNumber: 195,
+                        columnNumber: 9
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+                lineNumber: 191,
+                columnNumber: 7
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "mt-2.5 overflow-hidden rounded-2xl bg-paper-raised/80 p-2.5 font-mono text-[11.5px] leading-[1.15] text-ink",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("pre", {
+                    className: "font-mono inline-block",
+                    children: [
+                        border,
+                        "\n",
+                        scoreRow,
+                        "\n",
+                        border,
+                        "\n",
+                        renderAsciiRows(),
+                        "\n",
+                        border
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+                    lineNumber: 213,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
+                fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+                lineNumber: 212,
+                columnNumber: 7
+            }, this)
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ui/widgets/flappy-bird-widget.tsx",
+        lineNumber: 186,
+        columnNumber: 5
+    }, this);
+}
+_s(FlappyBirdWidget, "oYqzrZfuDC74VUfX+IiP4VNPi2U=");
+_c = FlappyBirdWidget;
+var _c;
+__turbopack_context__.k.register(_c, "FlappyBirdWidget");
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+"[project]/lib/data.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "drawingsList",
+    ()=>drawingsList,
+    "experiences",
+    ()=>experiences,
+    "initialChecklist",
+    ()=>initialChecklist,
+    "latestChangelog",
+    ()=>latestChangelog,
+    "profile",
+    ()=>profile,
+    "projects",
+    ()=>projects,
+    "spotifyPlaylist",
+    ()=>spotifyPlaylist,
+    "stack",
+    ()=>stack,
+    "testimonials",
+    ()=>testimonials,
+    "writings",
+    ()=>writings
+]);
+const profile = {
+    name: "Nafriel Ramadhan",
+    role: "Creative Engineer",
+    location: "Jakarta, ID",
+    tagline: "Building fast, clean, and delightful web applications — from idea to production.",
+    headline: "who loves turning ideas into product people can actually use.",
+    bio: "With a background in technology and a passion for product & design, he brings engineering and creativity together to build meaningful things.",
+    available: true,
+    email: "muhammad.nafriel@gmail.com",
+    currentWork: "Learner @Apple Developer Academy Indonesia",
+    nowPlaying: {
+        title: "Burning Hour",
+        artist: "Jadu Heart",
+        spotifyUrl: "https://open.spotify.com/search/Jadu%20Heart%20Burning%20Hour"
+    },
+    socials: [
+        {
+            label: "GitHub",
+            href: "https://github.com/nafrielramadhan"
+        },
+        {
+            label: "LinkedIn",
+            href: "https://www.linkedin.com/in/muhammad-nafriel-ramadhan-400117208/"
+        },
+        {
+            label: "Instagram",
+            href: "https://www.instagram.com/nafradhan/"
+        }
+    ]
+};
+const drawingsList = [
+    {
+        id: "1",
+        title: "Bali Girl",
+        src: "/drawing/bali_girl.PNG",
+        medium: "Procreate"
+    },
+    {
+        id: "2",
+        title: "Fairy",
+        src: "/drawing/fairy.PNG",
+        medium: "Procreate"
+    },
+    {
+        id: "3",
+        title: "Group Fairy",
+        src: "/drawing/group_fairy.PNG",
+        medium: "Procreate"
+    },
+    {
+        id: "4",
+        title: "Rabbit",
+        src: "/drawing/rabbit.PNG",
+        medium: "Procreate"
+    }
+];
+const spotifyPlaylist = [
+    {
+        title: "Burning Hour",
+        artist: "Jadu Heart",
+        album: "Hyper Romance",
+        duration: 279,
+        audioUrl: "/audio/burning_hour.mp3",
+        coverImage: "/audio/hyper romance_jadu heart.jpg",
+        spotifyUrl: "https://open.spotify.com/search/Jadu%20Heart%20Burning%20Hour",
+        gradient: "from-purple-900 via-indigo-900 to-slate-950"
+    },
+    {
+        title: "The Only Exception",
+        artist: "Paramore",
+        album: "Brand New Eyes",
+        duration: 267,
+        audioUrl: "/audio/the_only_exception.mp3",
+        coverImage: "/audio/the_only_exception.jpg",
+        spotifyUrl: "https://open.spotify.com/search/Paramore%20The%20Only%20Exception",
+        gradient: "from-amber-600 to-yellow-950"
+    }
+];
+const testimonials = [
+    {
+        name: "Alex Johnson",
+        role: "Engineering Manager at TechCorp",
+        quote: "Write a short testimonial from a colleague, manager, or client you've worked with."
+    },
+    {
+        name: "Sarah Lee",
+        role: "Product Manager at StudioLab",
+        quote: "Write a second testimonial here — highlighting your collaboration, communication, or code quality."
+    },
+    {
+        name: "David Chen",
+        role: "Staff Software Engineer",
+        quote: "Write a third testimonial here. You can customize or remove this if you don't have testimonials yet."
+    }
+];
+const stack = [
+    {
+        category: "Skills",
+        items: [
+            "Product Management",
+            "UI/UX Design",
+            "Data Analysis",
+            "AI Engineer",
+            "Front-end Developing"
+        ]
+    },
+    {
+        category: "Programming Languages",
+        items: [
+            "TypeScript",
+            "JavaScript",
+            "HTML5",
+            "CSS3",
+            "Java",
+            "Python",
+            "SQL",
+            "C#"
+        ]
+    },
+    {
+        category: "Frameworks",
+        items: [
+            "Next.js",
+            "React",
+            "Tailwind CSS",
+            "Spring Boot"
+        ]
+    },
+    {
+        category: "Tools",
+        items: [
+            "Jira",
+            "Asana",
+            "Figma",
+            "Adobe Creative Suite",
+            "Tableau",
+            "Excel",
+            "Power BI"
+        ]
+    }
+];
+const experiences = [
+    {
+        role: "iOS Developer / Learner",
+        company: "Apple Developer Academy Indonesia",
+        period: "Feb 2026 — Present",
+        points: [
+            "Developed iOS applications using Swift and SwiftUI, applying Apple Human Interface Guidelines (HIG) for intuitive UI/UX.",
+            "Collaborated in cross-functional teams to design, prototype, and iterate app features through agile sprints.",
+            "Integrated APIs and explored AI-driven features to enhance application functionality.",
+            "Conducted user testing and incorporated feedback to improve usability and performance."
+        ],
+        skills: [
+            "Swift",
+            "SwiftUI",
+            "Apple HIG",
+            "Agile",
+            "API Integration"
+        ]
+    },
+    {
+        role: "Research Assistant",
+        company: "ML & Computer Vision Lab - Faculty of Computer Science Universitas Indonesia",
+        period: "Oct 2025 — May 2026",
+        points: [
+            "Built a large-scale dataset for machine translation from Bahasa Indonesia text into SIBI and BISINDO sign language glosses using TVRI news broadcasts, leveraging OCR, ASR, computer vision, and video processing pipelines for automated data extraction and alignment.",
+            "Developed machine translation models for converting Bahasa Indonesia text into SIBI and BISINDO sign language glosses through dataset curation, preprocessing, and fine-tuning multilingual transformer models such as NLLB-200 and mBART50.",
+            "Researched how open-source LLMs, such as Gemma 2 9B, Llama 3.1 8B, and Qwen 2.5 7B, can be applied to machine translation from Bahasa Indonesia into SIBI and BISINDO sign language glosses using in-context learning and few-shot prompting.",
+            "Published an Indonesian Sign Language dataset consisting of Bahasa Indonesia and SIBI sentence pairs through intellectual property registration (HKI), along with an optimized dataset splitting strategy to support the development of translation models and improve accessibility for the Deaf community."
+        ],
+        skills: [
+            "Machine Translation",
+            "Transformers",
+            "Computer Vision",
+            "LLMs",
+            "NLP",
+            "HKI"
+        ]
+    },
+    {
+        role: "Data & AI Technology Consultant",
+        company: "RSM Indonesia",
+        period: "Oct 2025 — Feb 2026",
+        points: [
+            "Developed and maintained backend services using Django, designing secure REST APIs and optimizing data flow between client systems and internal analytics platforms.",
+            "Built and integrated React-based front-end dashboards for data visualization, enhancing user experience and interactivity.",
+            "Implemented machine learning models for client-specific predictive analytics.",
+            "Created Tableau dashboards to visualize KPIs, investment trends, and executive summaries for client presentations."
+        ],
+        skills: [
+            "Django",
+            "REST APIs",
+            "React",
+            "Predictive Analytics",
+            "Tableau"
+        ]
+    },
+    {
+        role: "Technical Product Manager",
+        company: "Errai Pasifik (part of loopup.com)",
+        period: "Jul — Sep 2025",
+        points: [
+            "Led cross-functional teams of software engineers and quality assurance in Indonesia, while collaborating remotely with teams in the United Kingdom and United States.",
+            "Successfully managed the transition from a monolithic architecture to microservices and managed the development of a new management portal, LoopUpOne.",
+            "Applied agile methodologies and used Jira daily to create tickets, track progress, and manage ongoing tasks.",
+            "Designed UI prototypes using Figma to support product development and stakeholder alignment."
+        ],
+        skills: [
+            "Product Management",
+            "Microservices",
+            "Agile / Jira",
+            "Figma"
+        ]
+    },
+    {
+        role: "Full-Stack Developer",
+        company: "Universitas Islam Internasional Indonesia",
+        period: "Feb — May 2025",
+        points: [
+            "Conducted user research to identify key pain points and requirements.",
+            "Revamped the university's official website using Next.js.",
+            "Redesigned UI/UX and built a comprehensive design system.",
+            "Developed and deployed 20+ fully responsive web pages."
+        ],
+        skills: [
+            "Next.js",
+            "React",
+            "UI/UX Design",
+            "Design System"
+        ]
+    },
+    {
+        role: "Teaching Assistant of ICT4D, OS, Data & Network",
+        company: "Faculty of Computer Science Universitas Indonesia",
+        period: "Feb 2025 — Jan 2026",
+        points: [
+            "Assisted lecturers in preparing materials, grading, and mentoring 200+ students in ICT4D & Operating Systems & Data Communication Network courses.",
+            "Conducted study group sessions to help students prepare for assignments and exams.",
+            "Assisted lectures in presenting and teaching students specifically about how technology can be used to improve societal well-being and support the SDGs.",
+            "Guided students in applying ICT strategies to solve real-world development challenges through study case and group assignments."
+        ],
+        skills: [
+            "Mentoring",
+            "Operating Systems",
+            "Networking",
+            "ICT4D"
+        ]
+    },
+    {
+        role: "AI Engineer Scholar",
+        company: "Laskar AI (by NVIDIA and Lintasarta)",
+        period: "Jan — May 2025",
+        points: [
+            "Selected as one of the scholars from 1,600+ applicants.",
+            "Completed intensive training in data analytics, data science, Python programming, machine learning, and artificial intelligence.",
+            "Built hands-on projects including sentiment analysis, image classification, data analytics, and interactive dashboards with Streamlit.",
+            "Developed RecycleLens, an AI-powered web app that classifies garbage from camera input and provides recycling tips and environmental impact insights."
+        ],
+        skills: [
+            "Python",
+            "Machine Learning",
+            "Streamlit",
+            "Computer Vision"
+        ]
+    }
+];
+const projects = [
+    {
+        id: "draw-and-say",
+        name: "Draw & Say",
+        description: "Draw something, then listen to how it's pronounced! A fun and simple game for kids to learn pronunciation.",
+        coverImage: "/cover/drawsay.png",
+        tags: [
+            "SwiftUI",
+            "CoreHaptics",
+            "UIKit",
+            "AVFoundation"
+        ],
+        readMoreHref: "#"
+    },
+    {
+        id: "beaming",
+        name: "Beaming",
+        description: "Helping deaf and hard-of-hearing people know who is speaking and follow every conversation.",
+        coverImage: "/cover/beaming.png",
+        tags: [
+            "SwiftUI",
+            "AVFoundation",
+            "Speech",
+            "Network",
+            "Observation",
+            "UIKit"
+        ],
+        readMoreHref: "#"
+    },
+    {
+        id: "pawtap",
+        name: "PawTap",
+        description: "A short, playful game with a little competition, a little calm, and plenty of meows. Simple fun that helps people connect.",
+        coverImage: "/cover/pawtap.png",
+        tags: [
+            "SwiftUI",
+            "CoreHaptics",
+            "UIKit",
+            "AVFoundation"
+        ],
+        readMoreHref: "#"
+    },
+    {
+        id: "citrus",
+        name: "Citrus",
+        description: "IoT system designed to automate the sorting and grading of oranges based on their physical quality. It combines computer vision, sensors, and automated mechanical sorting to evaluate each orange in real time and categorize it into predefined grades.",
+        coverImage: "/cover/citrus.png",
+        tags: [
+            "SwiftUI",
+            "CoreML",
+            "Vision",
+            "ESP32",
+            "C++",
+            "MQTT",
+            "HiveMQ Cloud",
+            "Combine",
+            "Swift Charts",
+            "UIKit",
+            "AVFoundation"
+        ],
+        readMoreHref: "#"
+    },
+    {
+        id: "muscleup",
+        name: "MuscleUp",
+        description: "MuscleUp is a fitness tracking app that automatically logs your workouts through your Apple Watch. It tracks your exercises, reps, sets, and weights effortlessly while giving you detailed insights into your performance over time. By visualizing your progress, MuscleUp helps you stay consistent, train smarter, and maximize your gym growth.",
+        coverImage: "/cover/muscleup.png",
+        tags: [
+            "Swift",
+            "SwiftUI",
+            "Swift Charts",
+            "Foundation",
+            "Combine",
+            "Core Motion",
+            "Watch Connectivity"
+        ],
+        readMoreHref: "#"
+    }
+];
+const initialChecklist = [
+    {
+        id: "1",
+        label: "Browse the homepage",
+        completed: true
+    },
+    {
+        id: "2",
+        label: "Try drawing on a photo",
+        completed: false
+    },
+    {
+        id: "3",
+        label: "Check out my work",
+        completed: false
+    },
+    {
+        id: "4",
+        label: "Play flappy bird in desktop",
+        completed: false
+    },
+    {
+        id: "5",
+        label: "Try to go to the footer",
+        completed: false
+    },
+    {
+        id: "6",
+        label: "Stay hydrated",
+        completed: true
+    }
+];
+const writings = [
+    {
+        title: "Article Title One",
+        snippet: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...",
+        readTime: "4 MIN READ",
+        href: "#"
+    },
+    {
+        title: "Article Title Two",
+        snippet: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua...",
+        readTime: "8 MIN READ",
+        href: "#"
+    }
+];
+const latestChangelog = {
+    title: "Sticky Navbar, Bundle Optimizations & Canvas",
+    date: "Mar 30, 2026",
+    version: "V6.27.5"
+};
+if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
+    __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
+}
+}),
+]);
+
+//# sourceMappingURL=_03n4p69._.js.map
